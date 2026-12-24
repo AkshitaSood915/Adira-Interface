@@ -15,7 +15,7 @@ export default function ContactUs() {
         Contact Us
       </h2>
 
-      <div className="flex justify-center mb-10">
+      <div className="flex flex-wrap justify-center gap-8 mb-10">
         <div className="flex flex-col items-center">
           <img
             src="/akshita.jpg"
@@ -24,6 +24,16 @@ export default function ContactUs() {
           />
           <p className="text-sm font-medium text-white">Akshita Sood</p>
           <p className="text-xs text-neutral-400">Applied AI Engineer</p>
+        </div>
+
+        <div className="flex flex-col items-center">
+          <img
+            src="/anay.jpg"
+            alt="Anay Verma"
+            className="w-24 h-24 rounded-full border-2 border-neutral-600 object-cover mb-2 bg-neutral-900"
+          />
+          <p className="text-sm font-medium text-white">Anay Verma</p>
+          <p className="text-xs text-neutral-400">Backend Developer</p>
         </div>
       </div>
 
