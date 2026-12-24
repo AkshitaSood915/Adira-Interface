@@ -30,7 +30,7 @@ export default function ContactUs() {
           <img
             src="/anay.jpg"
             alt="Anay Verma"
-            className="w-24 h-24 rounded-full border-2 border-neutral-600 object-cover mb-2 bg-neutral-900"
+            className="w-24 h-24 rounded-full border-2 border-neutral-600 object-cover object-top mb-2 bg-neutral-900"
           />
           <p className="text-sm font-medium text-white">Anay Verma</p>
           <p className="text-xs text-neutral-400">Backend Developer</p>
